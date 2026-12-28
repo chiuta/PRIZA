@@ -1,0 +1,147 @@
+{
+  "id": "priza",
+  "name": "PRIZA",
+  "tagline": "încarcă mașina electrică",
+  "singular": "Stație de încărcare",
+  "icon": "🔌",
+  "color": "#6a1b9a",
+  "data": "https://chiuta.ro/vatra-date/priza/",
+  "tag": "vatra-priza",
+  "version": "0.2.1",
+  "fields": {
+    "operator": "Operator",
+    "opening_hours": "Program",
+    "fee": "Cu plată",
+    "capacity": "Locuri",
+    "socket:type2": "Prize Type 2",
+    "socket:type2_combo": "Prize CCS",
+    "socket:chademo": "Prize CHAdeMO",
+    "socket:schuko": "Prize Schuko"
+  },
+  "reports": {
+    "ok": "⚡ Funcționează",
+    "busy": "🚗 Ocupată",
+    "broken": "🔧 Defectă"
+  },
+  "bad": [
+    "broken"
+  ],
+  "filters": [
+    {
+      "id": "ccs",
+      "tag": "socket:type2_combo",
+      "has": true,
+      "label": "CCS"
+    },
+    {
+      "id": "t2",
+      "tag": "socket:type2",
+      "has": true,
+      "label": "Type 2"
+    },
+    {
+      "id": "h24",
+      "tag": "opening_hours",
+      "value": "24/7",
+      "label": "Non-stop"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "charge your electric car",
+      "singular": "Charging station",
+      "fields": {
+        "operator": "Operator",
+        "opening_hours": "Hours",
+        "fee": "Fee",
+        "capacity": "Spaces",
+        "socket:type2": "Type 2 sockets",
+        "socket:type2_combo": "CCS plugs",
+        "socket:chademo": "CHAdeMO plugs",
+        "socket:schuko": "Schuko sockets"
+      },
+      "reports": {
+        "ok": "⚡ Working",
+        "busy": "🚗 Occupied",
+        "broken": "🔧 Broken"
+      },
+      "filters": {
+        "ccs": "CCS",
+        "t2": "Type 2",
+        "h24": "24/7"
+      }
+    },
+    "hu": {
+      "tagline": "töltsd az elektromos autót",
+      "singular": "Töltőállomás",
+      "fields": {
+        "operator": "Üzemeltető",
+        "opening_hours": "Nyitvatartás",
+        "fee": "Fizetős",
+        "capacity": "Férőhelyek",
+        "socket:type2": "Type 2 aljzat",
+        "socket:type2_combo": "CCS csatlakozó",
+        "socket:chademo": "CHAdeMO csatlakozó",
+        "socket:schuko": "Schuko aljzat"
+      },
+      "reports": {
+        "ok": "⚡ Működik",
+        "busy": "🚗 Foglalt",
+        "broken": "🔧 Hibás"
+      },
+      "filters": {
+        "ccs": "CCS",
+        "t2": "Type 2",
+        "h24": "Éjjel-nappal"
+      }
+    },
+    "de": {
+      "tagline": "lade dein Elektroauto",
+      "singular": "Ladestation",
+      "fields": {
+        "operator": "Betreiber",
+        "opening_hours": "Öffnungszeiten",
+        "fee": "Gebührenpflichtig",
+        "capacity": "Plätze",
+        "socket:type2": "Typ-2-Dosen",
+        "socket:type2_combo": "CCS-Stecker",
+        "socket:chademo": "CHAdeMO-Stecker",
+        "socket:schuko": "Schuko-Dosen"
+      },
+      "reports": {
+        "ok": "⚡ Funktioniert",
+        "busy": "🚗 Belegt",
+        "broken": "🔧 Defekt"
+      },
+      "filters": {
+        "ccs": "CCS",
+        "t2": "Type 2",
+        "h24": "Rund um die Uhr"
+      }
+    },
+    "fr": {
+      "tagline": "rechargez votre voiture électrique",
+      "singular": "Borne de recharge",
+      "fields": {
+        "operator": "Exploitant",
+        "opening_hours": "Horaires",
+        "fee": "Payant",
+        "capacity": "Places",
+        "socket:type2": "Prises Type 2",
+        "socket:type2_combo": "Prises CCS",
+        "socket:chademo": "Prises CHAdeMO",
+        "socket:schuko": "Prises Schuko"
+      },
+      "reports": {
+        "ok": "⚡ Fonctionne",
+        "busy": "🚗 Occupée",
+        "broken": "🔧 En panne"
+      },
+      "filters": {
+        "ccs": "CCS",
+        "t2": "Type 2",
+        "h24": "24 h/24"
+      }
+    }
+  }
+}
