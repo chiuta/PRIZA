@@ -1,0 +1,46 @@
+{
+ "tagline": "elektrik maşinañnı zaryad et",
+ "singular": "Zaryad stantsiyası",
+ "fields": {
+  "operator": "İşletici",
+  "opening_hours": "İş saatları",
+  "fee": "Tölevli",
+  "capacity": "Yerler",
+  "socket:type2": "Type 2 rozetkaları",
+  "socket:type2_combo": "CCS ştekerleri",
+  "socket:chademo": "CHAdeMO ştekerleri",
+  "socket:schuko": "Schuko rozetkaları"
+ },
+ "reports": {
+  "ok": "⚡ Çalışa",
+  "busy": "🚗 Band",
+  "broken": "🔧 Bozuq"
+ },
+ "landing": {
+  "headline": "Qayda zaryad etip olasıñ?",
+  "lead": "Romaniyada elektrik maşinaları içün zaryad stantsiyaları haritada, belli rozetka çeşitleri ve şoferlerniñ haberlerinen.",
+  "cards": [
+   [
+    "🔌",
+    "Uyğun şteker",
+    "CCS, Type 2 ve 24/7 süzgüçleri. Tek malümatında şu şteker kösterilgen stantsiyalar körüne."
+   ],
+   [
+    "🔧",
+    "Çalışamı?",
+    "Şoferler bildire: çalışa, band yaki bozuq."
+   ]
+  ],
+  "faq": [
+   [
+    "Bandlıq canlı kösterilemi?",
+    "Yoq. Tek bir insannıñ soñki haberini ve onıñ tarihını köresiñ. Aniq malümat içün işleticiniñ programmasını qullan."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

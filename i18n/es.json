@@ -1,0 +1,46 @@
+{
+ "tagline": "carga tu coche eléctrico",
+ "singular": "Punto de recarga",
+ "fields": {
+  "operator": "Gestor",
+  "opening_hours": "Horario",
+  "fee": "De pago",
+  "capacity": "Plazas",
+  "socket:type2": "Tomas tipo 2",
+  "socket:type2_combo": "Conectores CCS",
+  "socket:chademo": "Conectores CHAdeMO",
+  "socket:schuko": "Tomas Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Funciona",
+  "busy": "🚗 Ocupado",
+  "broken": "🔧 Averiado"
+ },
+ "landing": {
+  "headline": "¿Dónde puedes cargar?",
+  "lead": "Puntos de recarga de vehículos eléctricos de Rumanía en un mapa, con los tipos de toma conocidos y avisos de conductores.",
+  "cards": [
+   [
+    "🔌",
+    "El conector adecuado",
+    "Filtros para CCS, tipo 2 y 24/7. Solo aparecen los puntos cuyos datos incluyen ese conector."
+   ],
+   [
+    "🔧",
+    "¿Funciona?",
+    "Los conductores avisan: funciona, ocupado o averiado."
+   ]
+  ],
+  "faq": [
+   [
+    "¿La ocupación es en tiempo real?",
+    "No. Solo ves el último aviso de una persona, con su fecha. Para saber la disponibilidad exacta, usa la app del operador."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Tipo 2",
+  "h24": "24/7"
+ }
+}

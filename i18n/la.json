@@ -1,0 +1,46 @@
+{
+ "tagline": "autocinetum electricum onera",
+ "singular": "Statio onerationis",
+ "fields": {
+  "operator": "Curator",
+  "opening_hours": "Horae",
+  "fee": "Pretium",
+  "capacity": "Loci",
+  "socket:type2": "Foramina Type 2",
+  "socket:type2_combo": "Connexus CCS",
+  "socket:chademo": "Connexus CHAdeMO",
+  "socket:schuko": "Foramina Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Operatur",
+  "busy": "🚗 Occupata",
+  "broken": "🔧 Fracta"
+ },
+ "landing": {
+  "headline": "Ubi onerare potes?",
+  "lead": "Stationes onerationis autocinetorum electricorum in Romania in tabula, cum generibus foraminum notis et nuntiis aurigarum.",
+  "cards": [
+   [
+    "🔌",
+    "Connexus aptus",
+    "Cribra pro CCS, Type 2 et 24/7. Tantum stationes ostenduntur quarum data connexum memorant."
+   ],
+   [
+    "🔧",
+    "Operaturne?",
+    "Aurigae nuntiant: operatur, occupata aut fracta."
+   ]
+  ],
+  "faq": [
+   [
+    "Occupatione praesente utiturne?",
+    "Minime. Tantum novissimum hominis nuntium cum die vides. Ad certam disponibilitatem applicatione curatoris utere."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

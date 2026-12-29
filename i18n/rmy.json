@@ -1,0 +1,46 @@
+{
+ "tagline": "ladav ćiro elektrikano vurdon",
+ "singular": "Ladavimasqi stàcia",
+ "fields": {
+  "operator": "Operatori",
+  "opening_hours": "Programo",
+  "fee": "Pokinimos",
+  "capacity": "Thana",
+  "socket:type2": "Type 2 prìze",
+  "socket:type2_combo": "CCS prìze",
+  "socket:chademo": "CHAdeMO prìze",
+  "socket:schuko": "Schuko prìze"
+ },
+ "reports": {
+  "ok": "⚡ Kerel buti",
+  "busy": "🚗 Liardi",
+  "broken": "🔧 Phagli"
+ },
+ "landing": {
+  "headline": "Kaj śaj ladaves?",
+  "lead": "Stàcie vaś elektrikane vurdona ande Rumùnia pe harta, prinʒarde prizença thaj e śoferenqe raporturença.",
+  "cards": [
+   [
+    "🔌",
+    "I vorti prìza",
+    "Filtrur vaś CCS, Type 2 thaj 24/7. Dićhon numa e stàcie kaj e datură phenen i prìza."
+   ],
+   [
+    "🔧",
+    "Kerel buti?",
+    "E śofèrur phenen: kerel buti, liardi vaj phagli."
+   ]
+  ],
+  "faq": [
+   [
+    "Dićhol akana te si liardi?",
+    "Na. Dikhes numa o paluno raporto jekhe manuśesqo, lesqe datasa. Vaś ćaćikano dićhipen labăr i aplikàcia e operatoresqi."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

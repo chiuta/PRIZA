@@ -1,0 +1,46 @@
+{
+ "tagline": "naładuj samochód elektryczny",
+ "singular": "Stacja ładowania",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Godziny",
+  "fee": "Płatne",
+  "capacity": "Miejsca",
+  "socket:type2": "Gniazda Type 2",
+  "socket:type2_combo": "Wtyczki CCS",
+  "socket:chademo": "Wtyczki CHAdeMO",
+  "socket:schuko": "Gniazda Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Działa",
+  "busy": "🚗 Zajęta",
+  "broken": "🔧 Zepsuta"
+ },
+ "landing": {
+  "headline": "Gdzie można naładować auto?",
+  "lead": "Stacje ładowania w Rumunii na mapie, ze znanymi typami gniazd i zgłoszeniami kierowców.",
+  "cards": [
+   [
+    "🔌",
+    "Właściwa wtyczka",
+    "Filtry CCS, Type 2 i 24/7. Widać tylko stacje, których dane wymieniają daną wtyczkę."
+   ],
+   [
+    "🔧",
+    "Czy działa?",
+    "Kierowcy zgłaszają: działa, zajęta lub zepsuta."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy zajętość jest na żywo?",
+    "Nie. Widzisz tylko ostatnie zgłoszenie od człowieka, z datą. Dokładną dostępność sprawdź w aplikacji operatora."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

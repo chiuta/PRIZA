@@ -1,0 +1,46 @@
+{
+ "tagline": "nabi si elektromobil",
+ "singular": "Nabíjacia stanica",
+ "fields": {
+  "operator": "Prevádzkovateľ",
+  "opening_hours": "Otváracie hodiny",
+  "fee": "Spoplatnené",
+  "capacity": "Počet miest",
+  "socket:type2": "Zásuvky Type 2",
+  "socket:type2_combo": "Konektory CCS",
+  "socket:chademo": "Konektory CHAdeMO",
+  "socket:schuko": "Zásuvky Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Funguje",
+  "busy": "🚗 Obsadená",
+  "broken": "🔧 Pokazená"
+ },
+ "landing": {
+  "headline": "Kde sa dá nabíjať?",
+  "lead": "Nabíjacie stanice pre elektromobily v Rumunsku na mape so známymi typmi zásuviek a hláseniami vodičov.",
+  "cards": [
+   [
+    "🔌",
+    "Správny konektor",
+    "Filtre pre CCS, Type 2 a nonstop. Zobrazia sa len stanice, ktoré majú konektor uvedený v údajoch."
+   ],
+   [
+    "🔧",
+    "Funguje?",
+    "Vodiči hlásia: funguje, obsadená alebo pokazená."
+   ]
+  ],
+  "faq": [
+   [
+    "Je obsadenosť naživo?",
+    "Nie. Vidíš iba posledné hlásenie od človeka aj s dátumom. Presnú dostupnosť zistíš v aplikácii prevádzkovateľa."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "Nonstop"
+ }
+}

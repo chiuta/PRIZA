@@ -1,0 +1,46 @@
+{
+ "tagline": "elektrikli aracını şarj et",
+ "singular": "Şarj istasyonu",
+ "fields": {
+  "operator": "İşletmeci",
+  "opening_hours": "Saatler",
+  "fee": "Ücret",
+  "capacity": "Araç yeri",
+  "socket:type2": "Type 2 prizler",
+  "socket:type2_combo": "CCS soketleri",
+  "socket:chademo": "CHAdeMO soketleri",
+  "socket:schuko": "Schuko prizler"
+ },
+ "reports": {
+  "ok": "⚡ Çalışıyor",
+  "busy": "🚗 Dolu",
+  "broken": "🔧 Arızalı"
+ },
+ "landing": {
+  "headline": "Nerede şarj edebilirsin?",
+  "lead": "Romanya'daki elektrikli araç şarj istasyonları haritada; bilinen priz türleri ve sürücü bildirimleriyle.",
+  "cards": [
+   [
+    "🔌",
+    "Doğru priz",
+    "CCS, Type 2 ve 7/24 filtreleri. Yalnızca verisinde o priz belirtilen istasyonlar gösterilir."
+   ],
+   [
+    "🔧",
+    "Çalışıyor mu?",
+    "Sürücüler bildirir: çalışıyor, dolu ya da arızalı."
+   ]
+  ],
+  "faq": [
+   [
+    "Doluluk canlı mı?",
+    "Hayır. Yalnızca bir kişinin son bildirimini, tarihiyle birlikte görürsün. Kesin müsaitlik için işletmecinin uygulamasını kullan."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "7/24"
+ }
+}

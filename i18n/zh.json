@@ -1,0 +1,46 @@
+{
+ "tagline": "给电动汽车充电",
+ "singular": "充电站",
+ "fields": {
+  "operator": "运营方",
+  "opening_hours": "开放时间",
+  "fee": "收费",
+  "capacity": "车位",
+  "socket:type2": "Type 2 插座",
+  "socket:type2_combo": "CCS 插头",
+  "socket:chademo": "CHAdeMO 插头",
+  "socket:schuko": "Schuko 插座"
+ },
+ "reports": {
+  "ok": "⚡ 可用",
+  "busy": "🚗 占用中",
+  "broken": "🔧 故障"
+ },
+ "landing": {
+  "headline": "在哪里充电？",
+  "lead": "地图上的罗马尼亚电动车充电站，附已知插座类型和车主报告。",
+  "cards": [
+   [
+    "🔌",
+    "合适的插头",
+    "按 CCS、Type 2 和 24/7 筛选。只显示数据中列有该插头的充电站。"
+   ],
+   [
+    "🔧",
+    "能用吗？",
+    "车主报告：可用、占用中或故障。"
+   ]
+  ],
+  "faq": [
+   [
+    "占用情况是实时的吗？",
+    "不是。您只能看到某位用户的最新报告及其日期。要了解准确的可用情况，请用运营方的应用。"
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

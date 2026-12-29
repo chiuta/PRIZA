@@ -1,0 +1,46 @@
+{
+ "tagline": "ŝargu vian elektran aŭton",
+ "singular": "Ŝargostacio",
+ "fields": {
+  "operator": "Funkciiganto",
+  "opening_hours": "Horaro",
+  "fee": "Pago",
+  "capacity": "Lokoj",
+  "socket:type2": "Ingoj de tipo 2",
+  "socket:type2_combo": "CCS-ŝtopiloj",
+  "socket:chademo": "CHAdeMO-ŝtopiloj",
+  "socket:schuko": "Schuko-ingoj"
+ },
+ "reports": {
+  "ok": "⚡ Funkcias",
+  "busy": "🚗 Okupita",
+  "broken": "🔧 Difektita"
+ },
+ "landing": {
+  "headline": "Kie vi povas ŝargi?",
+  "lead": "Ŝargostacioj por elektraj aŭtoj en Rumanio sur mapo, kun konataj ingotipoj kaj raportoj de ŝoforoj.",
+  "cards": [
+   [
+    "🔌",
+    "La ĝusta ŝtopilo",
+    "Filtriloj por CCS, tipo 2 kaj 24/7. Montriĝas nur stacioj, kies datumoj mencias la ŝtopilon."
+   ],
+   [
+    "🔧",
+    "Ĉu ĝi funkcias?",
+    "Ŝoforoj raportas: funkcias, okupita aŭ difektita."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu la okupateco estas montrata realtempe?",
+    "Ne. Vi vidas nur la lastan raporton de homo, kun ĝia dato. Por preciza disponebleco uzu la aplikaĵon de la funkciiganto."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Tipo 2",
+  "h24": "24/7"
+ }
+}

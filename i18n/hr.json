@@ -1,0 +1,46 @@
+{
+ "tagline": "napuni svoj električni auto",
+ "singular": "Punionica",
+ "fields": {
+  "operator": "Upravitelj",
+  "opening_hours": "Radno vrijeme",
+  "fee": "Naplata",
+  "capacity": "Mjesta",
+  "socket:type2": "Utičnice Type 2",
+  "socket:type2_combo": "CCS priključci",
+  "socket:chademo": "CHAdeMO priključci",
+  "socket:schuko": "Schuko utičnice"
+ },
+ "reports": {
+  "ok": "⚡ Radi",
+  "busy": "🚗 Zauzeta",
+  "broken": "🔧 Pokvarena"
+ },
+ "landing": {
+  "headline": "Gdje možeš puniti?",
+  "lead": "Punionice za električna vozila u Rumunjskoj na karti, s poznatim vrstama priključaka i prijavama vozača.",
+  "cards": [
+   [
+    "🔌",
+    "Pravi priključak",
+    "Filtri za CCS, Type 2 i 0–24. Prikazuju se samo punionice čiji podaci navode taj priključak."
+   ],
+   [
+    "🔧",
+    "Radi li?",
+    "Vozači prijavljuju: radi, zauzeta ili pokvarena."
+   ]
+  ],
+  "faq": [
+   [
+    "Vidi li se zauzetost uživo?",
+    "Ne. Vidiš samo zadnju prijavu neke osobe, s datumom. Za točnu dostupnost koristi aplikaciju upravitelja."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "0–24"
+ }
+}

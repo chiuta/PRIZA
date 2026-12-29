@@ -1,0 +1,46 @@
+{
+ "tagline": "ricarica l’auto elettrica",
+ "singular": "Stazione di ricarica",
+ "fields": {
+  "operator": "Gestore",
+  "opening_hours": "Orari",
+  "fee": "A pagamento",
+  "capacity": "Posti",
+  "socket:type2": "Prese Type 2",
+  "socket:type2_combo": "Connettori CCS",
+  "socket:chademo": "Connettori CHAdeMO",
+  "socket:schuko": "Prese Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Funziona",
+  "busy": "🚗 Occupata",
+  "broken": "🔧 Guasta"
+ },
+ "landing": {
+  "headline": "Dove puoi ricaricare?",
+  "lead": "Le stazioni di ricarica per auto elettriche in Romania su una mappa, con i tipi di presa noti e le segnalazioni degli automobilisti.",
+  "cards": [
+   [
+    "🔌",
+    "La presa giusta",
+    "Filtri per CCS, Type 2 e 24/7. Compaiono solo le stazioni i cui dati indicano la presa."
+   ],
+   [
+    "🔧",
+    "Funziona?",
+    "Gli automobilisti segnalano: funziona, occupata o guasta."
+   ]
+  ],
+  "faq": [
+   [
+    "L’occupazione è in tempo reale?",
+    "No. Vedi solo l’ultima segnalazione di una persona, con la data. Per la disponibilità esatta usa l’app del gestore."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

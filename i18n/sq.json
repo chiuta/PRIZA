@@ -1,0 +1,46 @@
+{
+ "tagline": "kariko makinën elektrike",
+ "singular": "Stacion karikimi",
+ "fields": {
+  "operator": "Operatori",
+  "opening_hours": "Orari",
+  "fee": "Me pagesë",
+  "capacity": "Vende",
+  "socket:type2": "Priza Type 2",
+  "socket:type2_combo": "Spina CCS",
+  "socket:chademo": "Spina CHAdeMO",
+  "socket:schuko": "Priza Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Punon",
+  "busy": "🚗 I zënë",
+  "broken": "🔧 I prishur"
+ },
+ "landing": {
+  "headline": "Ku mund të karikosh?",
+  "lead": "Stacionet e karikimit për makina elektrike në Rumani në hartë, me llojet e njohura të prizave dhe raporte nga shoferët.",
+  "cards": [
+   [
+    "🔌",
+    "Spina e duhur",
+    "Filtra për CCS, Type 2 dhe 24/7. Shfaqen vetëm stacionet ku të dhënat e përmendin spinën."
+   ],
+   [
+    "🔧",
+    "A punon?",
+    "Shoferët raportojnë: punon, i zënë ose i prishur."
+   ]
+  ],
+  "faq": [
+   [
+    "A tregohet zënia në kohë reale?",
+    "Jo. Sheh vetëm raportin e fundit nga një person, me datën e tij. Për disponueshmëri të saktë përdor aplikacionin e operatorit."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}
