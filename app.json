@@ -7,7 +7,7 @@
   "color": "#6a1b9a",
   "data": "https://chiuta.ro/vatra-date/priza/",
   "tag": "vatra-priza",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "fields": {
     "operator": "Operator",
     "opening_hours": "Program",
@@ -142,6 +142,118 @@
         "t2": "Type 2",
         "h24": "24 h/24"
       }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde încarci mașina?",
+      "lead": "Stațiile de încărcare din România pe hartă, cu tipurile de priză cunoscute și rapoarte de la șoferi.",
+      "cards": [
+        [
+          "🔌",
+          "Priza potrivită",
+          "Filtre pentru CCS, Type 2 și non-stop. Apar doar stațiile la care datele menționează priza."
+        ],
+        [
+          "🔧",
+          "Funcționează?",
+          "Șoferii raportează: funcționează, ocupată sau defectă."
+        ]
+      ],
+      "faq": [
+        [
+          "Vede aplicația ocuparea în timp real?",
+          "Nu. Vezi doar ultimul raport al unui om, cu data lui. Pentru disponibilitate exactă folosește aplicația operatorului."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where can you charge?",
+      "lead": "EV charging stations in Romania on a map, with known socket types and drivers’ reports.",
+      "cards": [
+        [
+          "🔌",
+          "The right plug",
+          "Filters for CCS, Type 2 and 24/7. Only stations whose data lists the plug are shown."
+        ],
+        [
+          "🔧",
+          "Does it work?",
+          "Drivers report: working, occupied or broken."
+        ]
+      ],
+      "faq": [
+        [
+          "Is occupancy live?",
+          "No. You see only the latest report by a person, with its date. For exact availability use the operator’s app."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol töltheted az autót?",
+      "lead": "Románia töltőállomásai térképen, az ismert csatlakozótípusokkal és a sofőrök jelentéseivel.",
+      "cards": [
+        [
+          "🔌",
+          "A megfelelő csatlakozó",
+          "Szűrők: CCS, Type 2, éjjel-nappal. Csak ott jelenik meg, ahol az adat tartalmazza a csatlakozót."
+        ],
+        [
+          "🔧",
+          "Működik?",
+          "A sofőrök jelentik: működik, foglalt vagy hibás."
+        ]
+      ],
+      "faq": [
+        [
+          "Valós idejű a foglaltság?",
+          "Nem. Csak egy ember utolsó jelentését látod, dátummal. Pontos adatért használd az üzemeltető alkalmazását."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo lädst du dein Auto?",
+      "lead": "Ladestationen in Rumänien auf der Karte, mit bekannten Steckertypen und Meldungen von Fahrern.",
+      "cards": [
+        [
+          "🔌",
+          "Der passende Stecker",
+          "Filter für CCS, Type 2 und rund um die Uhr. Angezeigt wird nur, wo die Daten den Stecker nennen."
+        ],
+        [
+          "🔧",
+          "Funktioniert sie?",
+          "Fahrer melden: funktioniert, belegt oder defekt."
+        ]
+      ],
+      "faq": [
+        [
+          "Ist die Belegung live?",
+          "Nein. Du siehst nur die letzte Meldung eines Menschen mit Datum. Genaues zeigt die App des Betreibers."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où recharger ?",
+      "lead": "Les bornes de recharge de Roumanie sur une carte, avec les prises connues et les signalements des conducteurs.",
+      "cards": [
+        [
+          "🔌",
+          "La bonne prise",
+          "Filtres CCS, Type 2 et 24 h/24. Seules les bornes dont les données citent la prise apparaissent."
+        ],
+        [
+          "🔧",
+          "Elle marche ?",
+          "Les conducteurs signalent : fonctionne, occupée ou en panne."
+        ]
+      ],
+      "faq": [
+        [
+          "L’occupation est-elle en direct ?",
+          "Non. Vous voyez seulement le dernier signalement d’une personne, daté. Pour la disponibilité exacte, utilisez l’application de l’opérateur."
+        ]
+      ]
     }
   }
 }
