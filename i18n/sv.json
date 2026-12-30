@@ -1,0 +1,46 @@
+{
+ "tagline": "ladda elbilen",
+ "singular": "Laddstation",
+ "fields": {
+  "operator": "Operatör",
+  "opening_hours": "Öppettider",
+  "fee": "Avgift",
+  "capacity": "Platser",
+  "socket:type2": "Typ 2-uttag",
+  "socket:type2_combo": "CCS-kontakter",
+  "socket:chademo": "CHAdeMO-kontakter",
+  "socket:schuko": "Schuko-uttag"
+ },
+ "reports": {
+  "ok": "⚡ Fungerar",
+  "busy": "🚗 Upptagen",
+  "broken": "🔧 Trasig"
+ },
+ "landing": {
+  "headline": "Var kan man ladda?",
+  "lead": "Laddstationer för elbilar i Rumänien på en karta, med kända kontakttyper och förares rapporter.",
+  "cards": [
+   [
+    "🔌",
+    "Rätt kontakt",
+    "Filter för CCS, Typ 2 och dygnet runt. Bara stationer där data anger kontakten visas."
+   ],
+   [
+    "🔧",
+    "Fungerar den?",
+    "Förare rapporterar: fungerar, upptagen eller trasig."
+   ]
+  ],
+  "faq": [
+   [
+    "Visas beläggningen live?",
+    "Nej. Du ser bara senaste rapporten från en person, med datum. Använd operatörens app för exakt tillgänglighet."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Typ 2",
+  "h24": "24/7"
+ }
+}

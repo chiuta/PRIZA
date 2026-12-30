@@ -1,0 +1,46 @@
+{
+ "tagline": "įkraukite elektromobilį",
+ "singular": "Įkrovimo stotelė",
+ "fields": {
+  "operator": "Operatorius",
+  "opening_hours": "Darbo laikas",
+  "fee": "Mokestis",
+  "capacity": "Vietos",
+  "socket:type2": "Type 2 lizdai",
+  "socket:type2_combo": "CCS jungtys",
+  "socket:chademo": "CHAdeMO jungtys",
+  "socket:schuko": "Schuko lizdai"
+ },
+ "reports": {
+  "ok": "⚡ Veikia",
+  "busy": "🚗 Užimta",
+  "broken": "🔧 Sulūžęs"
+ },
+ "landing": {
+  "headline": "Kur įkrauti?",
+  "lead": "Elektromobilių įkrovimo stotelės Rumunijoje žemėlapyje su žinomais jungčių tipais ir vairuotojų pranešimais.",
+  "cards": [
+   [
+    "🔌",
+    "Tinkama jungtis",
+    "CCS, Type 2 ir visą parą filtrai. Rodomos tik stotelės, kurių duomenyse nurodyta jungtis."
+   ],
+   [
+    "🔧",
+    "Ar veikia?",
+    "Vairuotojai praneša: veikia, užimta ar sugedusi."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar užimtumas rodomas tiesiogiai?",
+    "Ne. Matote tik naujausią žmogaus pranešimą su data. Tiksliam prieinamumui naudokite operatoriaus programėlę."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

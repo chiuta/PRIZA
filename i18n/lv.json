@@ -1,0 +1,46 @@
+{
+ "tagline": "uzlādē elektroauto",
+ "singular": "Uzlādes stacija",
+ "fields": {
+  "operator": "Apsaimniekotājs",
+  "opening_hours": "Darba laiks",
+  "fee": "Ieejas maksa",
+  "capacity": "Vietas",
+  "socket:type2": "Type 2 ligzdas",
+  "socket:type2_combo": "CCS spraudņi",
+  "socket:chademo": "CHAdeMO spraudņi",
+  "socket:schuko": "Schuko ligzdas"
+ },
+ "reports": {
+  "ok": "⚡ Darbojas",
+  "busy": "🚗 Aizņemts",
+  "broken": "🔧 Salauzts"
+ },
+ "landing": {
+  "headline": "Kur uzlādēt?",
+  "lead": "Elektroauto uzlādes stacijas Rumānijā kartē ar zināmajiem spraudņu veidiem un vadītāju ziņojumiem.",
+  "cards": [
+   [
+    "🔌",
+    "Pareizais spraudnis",
+    "Filtri CCS, Type 2 un 24/7. Rāda tikai stacijas, kuru datos spraudnis ir minēts."
+   ],
+   [
+    "🔧",
+    "Vai darbojas?",
+    "Vadītāji ziņo: darbojas, aizņemts vai bojāts."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai noslodze ir tiešraidē?",
+    "Nē. Redzi tikai pēdējo cilvēka ziņojumu ar datumu. Precīzai pieejamībai izmanto operatora lietotni."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

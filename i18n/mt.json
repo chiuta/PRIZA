@@ -1,0 +1,46 @@
+{
+ "tagline": "iċċarġja l-karozza elettrika",
+ "singular": "Stazzjon tal-iċċarġjar",
+ "fields": {
+  "operator": "Operatur",
+  "opening_hours": "Ħinijiet",
+  "fee": "Dħul bi ħlas",
+  "capacity": "Postijiet",
+  "socket:type2": "Sokits Type 2",
+  "socket:type2_combo": "Plaggs CCS",
+  "socket:chademo": "Plaggs CHAdeMO",
+  "socket:schuko": "Sokits Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Jaħdem",
+  "busy": "🚗 Okkupat",
+  "broken": "🔧 Miksur"
+ },
+ "landing": {
+  "headline": "Fejn tista’ tiċċarġja?",
+  "lead": "Stazzjonijiet tal-iċċarġjar fir-Rumanija fuq mappa, bit-tipi ta’ sokits magħrufa u r-rapporti tas-sewwieqa.",
+  "cards": [
+   [
+    "🔌",
+    "Il-plagg it-tajjeb",
+    "Filtri għal CCS, Type 2 u 24/7. Jidhru biss stazzjonijiet li d-data tagħhom issemmi l-plagg."
+   ],
+   [
+    "🔧",
+    "Jaħdem?",
+    "Is-sewwieqa jirrappurtaw: jaħdem, okkupat jew miksur."
+   ]
+  ],
+  "faq": [
+   [
+    "L-okkupazzjoni hija diretta?",
+    "Le. Tara biss l-aħħar rapport ta’ persuna, bid-data. Għad-disponibbiltà eżatta uża l-app tal-operatur."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

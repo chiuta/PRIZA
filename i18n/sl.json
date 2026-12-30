@@ -1,0 +1,46 @@
+{
+ "tagline": "napolnite električni avto",
+ "singular": "Polnilnica",
+ "fields": {
+  "operator": "Upravljavec",
+  "opening_hours": "Delovni čas",
+  "fee": "Vstopnina",
+  "capacity": "Mesta",
+  "socket:type2": "Vtičnice Type 2",
+  "socket:type2_combo": "Priključki CCS",
+  "socket:chademo": "Priključki CHAdeMO",
+  "socket:schuko": "Vtičnice Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Deluje",
+  "busy": "🚗 Zasedeno",
+  "broken": "🔧 Polomljeno"
+ },
+ "landing": {
+  "headline": "Kje lahko polnite?",
+  "lead": "Polnilnice za električna vozila v Romuniji na zemljevidu z znanimi vrstami priključkov in sporočili voznikov.",
+  "cards": [
+   [
+    "🔌",
+    "Pravi priključek",
+    "Filtri za CCS, Type 2 in 24/7. Prikazane so le polnilnice, katerih podatki navajajo priključek."
+   ],
+   [
+    "🔧",
+    "Ali deluje?",
+    "Vozniki sporočajo: deluje, zasedeno ali pokvarjeno."
+   ]
+  ],
+  "faq": [
+   [
+    "Je zasedenost v živo?",
+    "Ne. Vidite le zadnje sporočilo človeka z datumom. Za točno razpoložljivost uporabite aplikacijo upravljavca."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

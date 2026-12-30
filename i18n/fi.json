@@ -1,0 +1,46 @@
+{
+ "tagline": "lataa sähköauto",
+ "singular": "Latausasema",
+ "fields": {
+  "operator": "Ylläpitäjä",
+  "opening_hours": "Aukioloajat",
+  "fee": "Pääsymaksu",
+  "capacity": "Paikkoja",
+  "socket:type2": "Type 2 -pistorasiat",
+  "socket:type2_combo": "CCS-pistokkeet",
+  "socket:chademo": "CHAdeMO-pistokkeet",
+  "socket:schuko": "Schuko-pistorasiat"
+ },
+ "reports": {
+  "ok": "⚡ Toimii",
+  "busy": "🚗 Varattu",
+  "broken": "🔧 Rikki"
+ },
+ "landing": {
+  "headline": "Missä voi ladata?",
+  "lead": "Romanian sähköautojen latausasemat kartalla, tunnetut pistoketyypit ja kuljettajien ilmoitukset.",
+  "cards": [
+   [
+    "🔌",
+    "Oikea pistoke",
+    "Suodattimet CCS, Type 2 ja 24/7. Vain asemat, joiden tiedoissa pistoke mainitaan, näytetään."
+   ],
+   [
+    "🔧",
+    "Toimiiko se?",
+    "Kuljettajat ilmoittavat: toimii, varattu tai rikki."
+   ]
+  ],
+  "faq": [
+   [
+    "Näkyykö varaustilanne reaaliajassa?",
+    "Ei. Näet vain ihmisen viimeisimmän ilmoituksen päivämäärineen. Tarkkaan saatavuuteen käytä operaattorin sovellusta."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

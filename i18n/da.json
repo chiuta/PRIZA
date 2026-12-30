@@ -1,0 +1,46 @@
+{
+ "tagline": "oplad din elbil",
+ "singular": "Ladestander",
+ "fields": {
+  "operator": "Operatør",
+  "opening_hours": "Åbningstider",
+  "fee": "Entré",
+  "capacity": "Pladser",
+  "socket:type2": "Type 2-stik",
+  "socket:type2_combo": "CCS-stik",
+  "socket:chademo": "CHAdeMO-stik",
+  "socket:schuko": "Schuko-stik"
+ },
+ "reports": {
+  "ok": "⚡ Virker",
+  "busy": "🚗 Optaget",
+  "broken": "🔧 I stykker"
+ },
+ "landing": {
+  "headline": "Hvor kan man oplade?",
+  "lead": "Ladestationer til elbiler i Rumænien på et kort med kendte stiktyper og bilisters indberetninger.",
+  "cards": [
+   [
+    "🔌",
+    "Det rigtige stik",
+    "Filtre for CCS, Type 2 og døgnåbent. Kun stationer, hvis data nævner stikket, vises."
+   ],
+   [
+    "🔧",
+    "Virker den?",
+    "Bilister indberetter: virker, optaget eller i stykker."
+   ]
+  ],
+  "faq": [
+   [
+    "Vises belægningen live?",
+    "Nej. Du ser kun en persons seneste indberetning med dato. Brug operatørens app for præcis ledighed."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

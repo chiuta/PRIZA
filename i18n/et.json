@@ -1,0 +1,46 @@
+{
+ "tagline": "laadi elektriautot",
+ "singular": "Laadimisjaam",
+ "fields": {
+  "operator": "Haldaja",
+  "opening_hours": "Lahtiolekuajad",
+  "fee": "Piletiraha",
+  "capacity": "Kohti",
+  "socket:type2": "Tüüp 2 pistikupesad",
+  "socket:type2_combo": "CCS-pistikud",
+  "socket:chademo": "CHAdeMO-pistikud",
+  "socket:schuko": "Schuko pistikupesad"
+ },
+ "reports": {
+  "ok": "⚡ Töötab",
+  "busy": "🚗 Hõivatud",
+  "broken": "🔧 Katki"
+ },
+ "landing": {
+  "headline": "Kus saab laadida?",
+  "lead": "Rumeenia elektriautode laadimisjaamad kaardil, teadaolevate pistikutüüpide ja juhtide teadetega.",
+  "cards": [
+   [
+    "🔌",
+    "Õige pistik",
+    "Filtrid CCS, Tüüp 2 ja 24/7 jaoks. Näidatakse ainult jaamu, mille andmetes pistik on."
+   ],
+   [
+    "🔧",
+    "Kas töötab?",
+    "Juhid teatavad: töötab, hõivatud või katki."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas hõivatus on reaalajas?",
+    "Ei. Näed ainult viimast inimese teadet koos kuupäevaga. Täpse saadavuse jaoks kasuta operaatori rakendust."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Tüüp 2",
+  "h24": "24/7"
+ }
+}

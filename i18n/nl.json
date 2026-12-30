@@ -1,0 +1,46 @@
+{
+ "tagline": "laad je elektrische auto",
+ "singular": "Laadstation",
+ "fields": {
+  "operator": "Exploitant",
+  "opening_hours": "Openingstijden",
+  "fee": "Toegangsprijs",
+  "capacity": "Plaatsen",
+  "socket:type2": "Type 2-stopcontacten",
+  "socket:type2_combo": "CCS-stekkers",
+  "socket:chademo": "CHAdeMO-stekkers",
+  "socket:schuko": "Schuko-stopcontacten"
+ },
+ "reports": {
+  "ok": "⚡ Werkt",
+  "busy": "🚗 Bezet",
+  "broken": "🔧 Kapot"
+ },
+ "landing": {
+  "headline": "Waar kun je laden?",
+  "lead": "Laadstations voor elektrische auto’s in Roemenië op een kaart, met bekende stekkertypes en meldingen van bestuurders.",
+  "cards": [
+   [
+    "🔌",
+    "De juiste stekker",
+    "Filters voor CCS, Type 2 en 24/7. Alleen stations met die stekker in de gegevens worden getoond."
+   ],
+   [
+    "🔧",
+    "Werkt het?",
+    "Bestuurders melden: werkt, bezet of kapot."
+   ]
+  ],
+  "faq": [
+   [
+    "Is de bezetting live?",
+    "Nee. Je ziet alleen de laatste melding van iemand, met datum. Gebruik voor exacte beschikbaarheid de app van de exploitant."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

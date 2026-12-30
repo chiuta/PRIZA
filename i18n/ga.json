@@ -1,0 +1,46 @@
+{
+ "tagline": "luchtaigh do charr leictreach",
+ "singular": "Stáisiún luchtaithe",
+ "fields": {
+  "operator": "Oibreoir",
+  "opening_hours": "Uaireanta",
+  "fee": "Táille",
+  "capacity": "Spásanna",
+  "socket:type2": "Soicéid Type 2",
+  "socket:type2_combo": "Plocóidí CCS",
+  "socket:chademo": "Plocóidí CHAdeMO",
+  "socket:schuko": "Soicéid Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Ag obair",
+  "busy": "🚗 Gafa",
+  "broken": "🔧 Briste"
+ },
+ "landing": {
+  "headline": "Cá bhféadfaidh tú luchtú?",
+  "lead": "Stáisiúin luchtaithe feithiclí leictreacha sa Rómáin ar léarscáil, leis na cineálacha soicéad atá ar eolas agus tuairiscí tiománaithe.",
+  "cards": [
+   [
+    "🔌",
+    "An phlocóid cheart",
+    "Scagairí do CCS, Type 2 agus 24/7. Ní thaispeántar ach stáisiúin a luann a sonraí an phlocóid."
+   ],
+   [
+    "🔧",
+    "An oibríonn sé?",
+    "Tuairiscíonn tiománaithe: ag obair, gafa nó briste."
+   ]
+  ],
+  "faq": [
+   [
+    "An bhfuil an áitíocht beo?",
+    "Níl. Ní fheiceann tú ach an tuairisc is déanaí ó dhuine, lena dáta. Le haghaidh infhaighteacht chruinn úsáid aip an oibreora."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}
