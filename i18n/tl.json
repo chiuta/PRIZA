@@ -1,0 +1,46 @@
+{
+ "tagline": "i-charge ang iyong de-kuryenteng sasakyan",
+ "singular": "Istasyon ng pag-charge",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Oras",
+  "fee": "Bayad",
+  "capacity": "Mga puwesto",
+  "socket:type2": "Mga Type 2 socket",
+  "socket:type2_combo": "Mga CCS plug",
+  "socket:chademo": "Mga CHAdeMO plug",
+  "socket:schuko": "Mga Schuko socket"
+ },
+ "reports": {
+  "ok": "⚡ Gumagana",
+  "busy": "🚗 May gumagamit",
+  "broken": "🔧 Sira"
+ },
+ "landing": {
+  "headline": "Saan ka makakapag-charge?",
+  "lead": "Mga istasyon ng pag-charge ng EV sa Romania sa mapa, may alam na uri ng socket at mga ulat ng drayber.",
+  "cards": [
+   [
+    "🔌",
+    "Ang tamang plug",
+    "Mga filter para sa CCS, Type 2 at 24/7. Mga istasyong nakalista sa datos ang plug lang ang ipinapakita."
+   ],
+   [
+    "🔧",
+    "Gumagana ba?",
+    "Nag-uulat ang mga drayber: gumagana, may gumagamit o sira."
+   ]
+  ],
+  "faq": [
+   [
+    "Live ba ang pagiging okupado?",
+    "Hindi. Ang pinakabagong ulat lang ng isang tao ang makikita mo, kasama ang petsa nito. Para sa eksaktong availability gamitin ang app ng operator."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

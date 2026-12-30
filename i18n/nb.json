@@ -1,0 +1,46 @@
+{
+ "tagline": "lad elbilen din",
+ "singular": "Ladestasjon",
+ "fields": {
+  "operator": "Operatør",
+  "opening_hours": "Åpningstider",
+  "fee": "Avgift",
+  "capacity": "Plasser",
+  "socket:type2": "Type 2-uttak",
+  "socket:type2_combo": "CCS-kontakter",
+  "socket:chademo": "CHAdeMO-kontakter",
+  "socket:schuko": "Schuko-uttak"
+ },
+ "reports": {
+  "ok": "⚡ Virker",
+  "busy": "🚗 Opptatt",
+  "broken": "🔧 Ødelagt"
+ },
+ "landing": {
+  "headline": "Hvor kan du lade?",
+  "lead": "Ladestasjoner for elbil i Romania på et kart, med kjente kontakttyper og bilisters rapporter.",
+  "cards": [
+   [
+    "🔌",
+    "Riktig kontakt",
+    "Filtre for CCS, Type 2 og døgnåpent. Bare stasjoner der dataene oppgir kontakten, vises."
+   ],
+   [
+    "🔧",
+    "Virker den?",
+    "Bilister rapporterer: virker, opptatt eller ødelagt."
+   ]
+  ],
+  "faq": [
+   [
+    "Vises ledighet i sanntid?",
+    "Nei. Du ser bare den siste rapporten fra en person, med dato. Bruk operatørens app for nøyaktig tilgjengelighet."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}
