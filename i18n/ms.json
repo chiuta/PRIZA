@@ -1,0 +1,46 @@
+{
+ "tagline": "cas kereta elektrik anda",
+ "singular": "Stesen pengecas",
+ "fields": {
+  "operator": "Pengendali",
+  "opening_hours": "Waktu operasi",
+  "fee": "Bayaran masuk",
+  "capacity": "Bilangan petak",
+  "socket:type2": "Soket Type 2",
+  "socket:type2_combo": "Palam CCS",
+  "socket:chademo": "Palam CHAdeMO",
+  "socket:schuko": "Soket Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Berfungsi",
+  "busy": "🚗 Sedang digunakan",
+  "broken": "🔧 Rosak"
+ },
+ "landing": {
+  "headline": "Di mana hendak mengecas?",
+  "lead": "Stesen pengecas kereta elektrik di Romania pada peta, dengan jenis soket yang diketahui dan laporan pemandu.",
+  "cards": [
+   [
+    "🔌",
+    "Palam yang betul",
+    "Penapis CCS, Type 2 dan 24/7. Hanya stesen yang datanya menyebut palam itu dipaparkan."
+   ],
+   [
+    "🔧",
+    "Adakah ia berfungsi?",
+    "Pemandu melaporkan: berfungsi, digunakan atau rosak."
+   ]
+  ],
+  "faq": [
+   [
+    "Adakah ketersediaan masa nyata?",
+    "Tidak. Anda hanya melihat laporan terakhir seseorang, dengan tarikhnya. Untuk maklumat tepat, semak aplikasi pengendali."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}
