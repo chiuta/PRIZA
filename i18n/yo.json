@@ -1,0 +1,46 @@
+{
+ "tagline": "gbá iná sínú ọkọ̀ mànàmáná rẹ",
+ "singular": "Ibùdó ìgbánásí",
+ "fields": {
+  "operator": "Olùṣàkóso",
+  "opening_hours": "Àwọn wákàtí",
+  "fee": "Owó ìwọlé",
+  "capacity": "Àwọn àyè ọkọ̀",
+  "socket:type2": "Ihò iná Type 2",
+  "socket:type2_combo": "Ìsopọ̀ CCS",
+  "socket:chademo": "Ìsopọ̀ CHAdeMO",
+  "socket:schuko": "Ihò iná Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Ó ń ṣiṣẹ́",
+  "busy": "🚗 Ẹnìkan ń lò ó",
+  "broken": "🔧 Ó bàjẹ́"
+ },
+ "landing": {
+  "headline": "Níbo ni o ti lè gbá iná?",
+  "lead": "Àwọn ibùdó ìgbánásí ọkọ̀ mànàmáná ní Romania lórí máàpù, pẹ̀lú irú ihò iná tí a mọ̀ àti ìjábọ̀ àwọn awakọ̀.",
+  "cards": [
+   [
+    "🔌",
+    "Ìsopọ̀ tó tọ́",
+    "Àwọn asẹ́ fún CCS, Type 2 àti 24/7. Àwọn ibùdó tí dátà wọn to ìsopọ̀ náà nìkan ló máa hàn."
+   ],
+   [
+    "🔧",
+    "Ṣé ó ń ṣiṣẹ́?",
+    "Àwọn awakọ̀ ń jábọ̀: ó ń ṣiṣẹ́, ẹnìkan ń lò ó tàbí ó bàjẹ́."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé ipò ìlò rẹ̀ jẹ́ ti ìsinsìnyí gan-an?",
+    "Rárá. Ìjábọ̀ tuntun jùlọ tí ènìyàn ṣe nìkan ni o máa rí, pẹ̀lú ọjọ́ rẹ̀. Fún mímọ̀ pàtó bóyá ó wà, lo áàpù olùṣàkóso."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

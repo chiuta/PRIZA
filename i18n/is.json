@@ -1,0 +1,46 @@
+{
+ "tagline": "hladdu rafbílinn þinn",
+ "singular": "Hleðslustöð",
+ "fields": {
+  "operator": "Rekstraraðili",
+  "opening_hours": "Opnunartími",
+  "fee": "Aðgangseyrir",
+  "capacity": "Stæði",
+  "socket:type2": "Type 2 innstungur",
+  "socket:type2_combo": "CCS-tengi",
+  "socket:chademo": "CHAdeMO-tengi",
+  "socket:schuko": "Schuko-innstungur"
+ },
+ "reports": {
+  "ok": "⚡ Virkar",
+  "busy": "🚗 Upptekið",
+  "broken": "🔧 Bilað"
+ },
+ "landing": {
+  "headline": "Hvar er hægt að hlaða?",
+  "lead": "Hleðslustöðvar fyrir rafbíla í Rúmeníu á korti, með þekktum gerðum tengla og tilkynningum ökumanna.",
+  "cards": [
+   [
+    "🔌",
+    "Rétta tengið",
+    "Síur fyrir CCS, Type 2 og 24/7. Aðeins eru sýndar stöðvar þar sem tengið er skráð í gögnunum."
+   ],
+   [
+    "🔧",
+    "Virkar hún?",
+    "Ökumenn tilkynna: virkar, upptekin eða biluð."
+   ]
+  ],
+  "faq": [
+   [
+    "Er staðan sýnd í rauntíma?",
+    "Nei. Þú sérð aðeins nýjustu tilkynningu frá notanda, með dagsetningu. Til að vita nákvæmlega hvað er laust skaltu nota app rekstraraðilans."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

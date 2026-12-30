@@ -1,0 +1,46 @@
+{
+ "tagline": "kargatu zure auto elektrikoa",
+ "singular": "Kargagunea",
+ "fields": {
+  "operator": "Operadorea",
+  "opening_hours": "Ordutegia",
+  "fee": "Sarrera-saria",
+  "capacity": "Plazak",
+  "socket:type2": "2 motako entxufe-harguneak",
+  "socket:type2_combo": "CCS konektoreak",
+  "socket:chademo": "CHAdeMO konektoreak",
+  "socket:schuko": "Schuko entxufe-harguneak"
+ },
+ "reports": {
+  "ok": "⚡ Badabil",
+  "busy": "🚗 Okupatuta",
+  "broken": "🔧 Hautsita"
+ },
+ "landing": {
+  "headline": "Non karga dezakezu?",
+  "lead": "Errumaniako ibilgailu elektrikoen kargaguneak mapan, ezagutzen diren entxufe motekin eta gidarien jakinarazpenekin.",
+  "cards": [
+   [
+    "🔌",
+    "Konektore egokia",
+    "CCS, 2 motako eta 24/7 iragazkiak. Datuetan konektore hori zerrendatuta duten kargaguneak bakarrik erakusten dira."
+   ],
+   [
+    "🔧",
+    "Badabil?",
+    "Gidariek jakinarazten dute: badabil, okupatuta edo hautsita."
+   ]
+  ],
+  "faq": [
+   [
+    "Okupazioa zuzenekoa da?",
+    "Ez. Pertsona baten azken jakinarazpena baino ez duzu ikusten, bere datarekin. Erabilgarritasun zehatza jakiteko, erabili operadorearen aplikazioa."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "2 mota",
+  "h24": "24/7"
+ }
+}

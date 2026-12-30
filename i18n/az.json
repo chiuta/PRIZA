@@ -1,0 +1,46 @@
+{
+ "tagline": "elektromobilinizi şarj edin",
+ "singular": "Şarj stansiyası",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "İş saatları",
+  "fee": "Ödəniş",
+  "capacity": "Yer sayı",
+  "socket:type2": "Type 2 rozetkaları",
+  "socket:type2_combo": "CCS ştekerləri",
+  "socket:chademo": "CHAdeMO ştekerləri",
+  "socket:schuko": "Schuko rozetkaları"
+ },
+ "reports": {
+  "ok": "⚡ İşləyir",
+  "busy": "🚗 Tutulub",
+  "broken": "🔧 Sınıq"
+ },
+ "landing": {
+  "headline": "Harada şarj etmək olar?",
+  "lead": "Rumıniyadakı elektromobil şarj stansiyaları xəritədə, məlum rozetka növləri və sürücülərin bildirişləri ilə.",
+  "cards": [
+   [
+    "🔌",
+    "Uyğun ştepsel",
+    "CCS, Type 2 və 24/7 üçün filtrlər. Yalnız məlumatında həmin ştepsel göstərilən stansiyalar göstərilir."
+   ],
+   [
+    "🔧",
+    "İşləyirmi?",
+    "Sürücülər bildirir: işləyir, tutulub və ya xarabdır."
+   ]
+  ],
+  "faq": [
+   [
+    "Məşğulluq canlı göstərilir?",
+    "Xeyr. Yalnız bir şəxsin son bildirişini tarixi ilə görürsünüz. Dəqiq əlçatanlıq üçün operatorun tətbiqindən istifadə edin."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

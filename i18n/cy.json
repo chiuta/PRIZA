@@ -1,0 +1,46 @@
+{
+ "tagline": "gwefru eich car trydan",
+ "singular": "Gorsaf wefru",
+ "fields": {
+  "operator": "Gweithredwr",
+  "opening_hours": "Oriau",
+  "fee": "Tâl mynediad",
+  "capacity": "Mannau parcio",
+  "socket:type2": "Socedi Math 2",
+  "socket:type2_combo": "Plygiau CCS",
+  "socket:chademo": "Plygiau CHAdeMO",
+  "socket:schuko": "Socedi Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Yn gweithio",
+  "busy": "🚗 Yn cael ei ddefnyddio",
+  "broken": "🔧 Wedi torri"
+ },
+ "landing": {
+  "headline": "Ble gallwch wefru?",
+  "lead": "Gorsafoedd gwefru cerbydau trydan yn Rwmania ar fap, gyda'r mathau o socedi hysbys ac adroddiadau gyrwyr.",
+  "cards": [
+   [
+    "🔌",
+    "Y plwg cywir",
+    "Hidlyddion ar gyfer CCS, Math 2 a 24/7. Dim ond gorsafoedd y mae eu data'n rhestru'r plwg a ddangosir."
+   ],
+   [
+    "🔧",
+    "Ydy'n gweithio?",
+    "Mae gyrwyr yn adrodd: yn gweithio, yn cael ei ddefnyddio neu wedi torri."
+   ]
+  ],
+  "faq": [
+   [
+    "Ydy'r wybodaeth defnydd yn fyw?",
+    "Nac ydy. Dim ond yr adroddiad diweddaraf gan berson a welwch, gyda'i ddyddiad. I wybod yn union a yw ar gael, defnyddiwch ap y gweithredwr."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Math 2",
+  "h24": "24/7"
+ }
+}

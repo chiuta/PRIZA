@@ -1,0 +1,46 @@
+{
+ "tagline": "shaja imoto yakho kagesi",
+ "singular": "Isiteshi sokushaja",
+ "fields": {
+  "operator": "Umsebenzisi ophethe",
+  "opening_hours": "Amahora",
+  "fee": "Imali yokungena",
+  "capacity": "Izikhala",
+  "socket:type2": "Amasokhethi e-Type 2",
+  "socket:type2_combo": "Amapulaki e-CCS",
+  "socket:chademo": "Amapulaki e-CHAdeMO",
+  "socket:schuko": "Amasokhethi e-Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Iyasebenza",
+  "busy": "🚗 Kuyasetshenziswa",
+  "broken": "🔧 Liphukile"
+ },
+ "landing": {
+  "headline": "Ungashajaphi?",
+  "lead": "Iziteshi zokushaja izimoto zikagesi eRomania emephini, nezinhlobo zamasokhethi ezaziwayo nemibiko yabashayeli.",
+  "cards": [
+   [
+    "🔌",
+    "Ipulaki elifanele",
+    "Izihlungi ze-CCS, Type 2 ne-24/7. Kuboniswa kuphela iziteshi okuthi idatha yazo ibale leyo pulaki."
+   ],
+   [
+    "🔧",
+    "Ingabe iyasebenza?",
+    "Abashayeli babika: iyasebenza, kuyasetshenziswa noma iphukile."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe ulwazi lokuthi iyasetshenziswa lungolwesikhathi sangempela?",
+    "Cha. Ubona kuphela umbiko wakamuva womuntu, nosuku lwawo. Ukuze wazi ngqo ukutholakala, sebenzisa i-app yomphathi wesiteshi."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "I-CCS",
+  "t2": "I-Type 2",
+  "h24": "24/7"
+ }
+}

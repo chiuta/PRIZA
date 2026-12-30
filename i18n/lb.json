@@ -1,0 +1,46 @@
+{
+ "tagline": "lued Ären Elektroauto",
+ "singular": "Luedstatioun",
+ "fields": {
+  "operator": "Bedreiwer",
+  "opening_hours": "Ëffnungszäiten",
+  "fee": "Entrée",
+  "capacity": "Plazen",
+  "socket:type2": "Typ-2-Prisen",
+  "socket:type2_combo": "CCS-Stecker",
+  "socket:chademo": "CHAdeMO-Stecker",
+  "socket:schuko": "Schuko-Prisen"
+ },
+ "reports": {
+  "ok": "⚡ Funktionéiert",
+  "busy": "🚗 Besat",
+  "broken": "🔧 Futti"
+ },
+ "landing": {
+  "headline": "Wou kann ee lueden?",
+  "lead": "Luedstatioune fir Elektroautoen a Rumänien op enger Kaart, mat bekannte Steckertypen a Meldunge vun de Chaufferen.",
+  "cards": [
+   [
+    "🔌",
+    "Dee richtege Stecker",
+    "Filtere fir CCS, Typ 2 an 24/7. Nëmme Statiounen, an deenen hiren Daten de Stecker steet, ginn ugewisen."
+   ],
+   [
+    "🔧",
+    "Funktionéiert se?",
+    "D'Chaufferë mellen: funktionéiert, besat oder futti."
+   ]
+  ],
+  "faq": [
+   [
+    "Gëtt d'Besetzung live gewisen?",
+    "Nee. Dir gesitt nëmmen déi lescht Meldung vun enger Persoun, mat Datum. Fir déi genee Disponibilitéit benotzt d'App vum Bedreiwer."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Typ 2",
+  "h24": "24/7"
+ }
+}

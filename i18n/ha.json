@@ -1,0 +1,46 @@
+{
+ "tagline": "caja motarka ta lantarki",
+ "singular": "Tashar caji",
+ "fields": {
+  "operator": "Mai gudanarwa",
+  "opening_hours": "Lokutan aiki",
+  "fee": "Kuɗin shiga",
+  "capacity": "Guraben mota",
+  "socket:type2": "Soket na Type 2",
+  "socket:type2_combo": "Filogin CCS",
+  "socket:chademo": "Filogin CHAdeMO",
+  "socket:schuko": "Soket na Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Yana aiki",
+  "busy": "🚗 Ana amfani da shi",
+  "broken": "🔧 Ya lalace"
+ },
+ "landing": {
+  "headline": "A ina za ka yi caji?",
+  "lead": "Tashoshin cajin motocin lantarki a Romania a kan taswira, tare da sanannun irin soket da rahotannin direbobi.",
+  "cards": [
+   [
+    "🔌",
+    "Filogin da ya dace",
+    "Matata na CCS, Type 2 da 24/7. Tashoshin da bayanansu suka lissafa filogin kawai ake nunawa."
+   ],
+   [
+    "🔧",
+    "Yana aiki?",
+    "Direbobi suna ruwaito: yana aiki, ana amfani da shi ko ya lalace."
+   ]
+  ],
+  "faq": [
+   [
+    "Ana ganin amfani kai tsaye?",
+    "A'a. Kana ganin rahoto na ƙarshe da mutum ya bayar ne kawai, tare da kwanan watansa. Don sanin samuwa daidai, yi amfani da manhajar mai gudanarwa."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

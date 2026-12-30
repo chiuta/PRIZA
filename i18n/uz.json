@@ -1,0 +1,46 @@
+{
+ "tagline": "elektromobilingizni quvvatlang",
+ "singular": "Quvvatlash stansiyasi",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Ish vaqti",
+  "fee": "Toʻlov",
+  "capacity": "Joylar soni",
+  "socket:type2": "Type 2 rozetkalari",
+  "socket:type2_combo": "CCS razyomlari",
+  "socket:chademo": "CHAdeMO razyomlari",
+  "socket:schuko": "Schuko rozetkalari"
+ },
+ "reports": {
+  "ok": "⚡ Ishlayapti",
+  "busy": "🚗 Band",
+  "broken": "🔧 Singan"
+ },
+ "landing": {
+  "headline": "Qayerda quvvatlash mumkin?",
+  "lead": "Ruminiyadagi elektromobil quvvatlash stansiyalari xaritada, maʼlum rozetka turlari va haydovchilar xabarlari bilan.",
+  "cards": [
+   [
+    "🔌",
+    "Mos razyom",
+    "CCS, Type 2 va 24/7 filtrlari. Faqat maʼlumotlarida shu razyom koʻrsatilgan stansiyalar chiqadi."
+   ],
+   [
+    "🔧",
+    "Ishlaydimi?",
+    "Haydovchilar xabar beradi: ishlayapti, band yoki buzilgan."
+   ]
+  ],
+  "faq": [
+   [
+    "Bandlik jonli koʻrsatiladimi?",
+    "Yoʻq. Siz faqat bir kishining soʻnggi xabarini sanasi bilan koʻrasiz. Aniq holat uchun operator ilovasidan foydalaning."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

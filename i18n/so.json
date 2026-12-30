@@ -1,0 +1,46 @@
+{
+ "tagline": "ka dallac baabuurkaaga korontada",
+ "singular": "Saldhigga dallacaadda",
+ "fields": {
+  "operator": "Hawlwadeenka",
+  "opening_hours": "Saacadaha",
+  "fee": "Khidmad",
+  "capacity": "Boosaska",
+  "socket:type2": "Saldhigyada Type 2",
+  "socket:type2_combo": "Fiilooyinka CCS",
+  "socket:chademo": "Fiilooyinka CHAdeMO",
+  "socket:schuko": "Saldhigyada Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Wuu shaqeynayaa",
+  "busy": "🚗 Waa la isticmaalayaa",
+  "broken": "🔧 Wuu jaban yahay"
+ },
+ "landing": {
+  "headline": "Xaggee ka dallacsan kartaa?",
+  "lead": "Saldhigyada dallacaadda baabuurta korontada ee Romania oo khariidad ku yaal, leh noocyada saldhigga la yaqaan iyo warbixinnada darawallada.",
+  "cards": [
+   [
+    "🔌",
+    "Fiilada saxda ah",
+    "Shaandhooyin CCS, Type 2 iyo 24/7. Kaliya saldhigyada xogtoodu ay ku qoran tahay fiiladaas ayaa la muujiyaa."
+   ],
+   [
+    "🔧",
+    "Ma shaqeeyaa?",
+    "Darawalladu waxay soo sheegaan: wuu shaqeynayaa, waa la isticmaalayaa ama wuu jaban yahay."
+   ]
+  ],
+  "faq": [
+   [
+    "Isticmaalka ma waqtiga dhabta ah baa?",
+    "Maya. Waxaad arkaysaa kaliya warbixintii ugu dambeysay ee qof, oo leh taariikhdeeda. Helitaanka saxda ah, isticmaal app-ka hawlwadeenka."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}

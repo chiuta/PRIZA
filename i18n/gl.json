@@ -1,0 +1,46 @@
+{
+ "tagline": "carga o teu coche eléctrico",
+ "singular": "Estación de recarga",
+ "fields": {
+  "operator": "Operador",
+  "opening_hours": "Horario",
+  "fee": "Entrada de pagamento",
+  "capacity": "Prazas",
+  "socket:type2": "Tomas Tipo 2",
+  "socket:type2_combo": "Conectores CCS",
+  "socket:chademo": "Conectores CHAdeMO",
+  "socket:schuko": "Tomas Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Funciona",
+  "busy": "🚗 Ocupado",
+  "broken": "🔧 Roto"
+ },
+ "landing": {
+  "headline": "Onde se pode cargar?",
+  "lead": "Estacións de recarga de vehículos eléctricos de Romanía nun mapa, cos tipos de toma coñecidos e os avisos de quen conduce.",
+  "cards": [
+   [
+    "🔌",
+    "O conector axeitado",
+    "Filtros para CCS, Tipo 2 e 24/7. Só se amosan as estacións cuxos datos indican o conector."
+   ],
+   [
+    "🔧",
+    "Funciona?",
+    "Quen conduce comunica: funciona, ocupado ou avariado."
+   ]
+  ],
+  "faq": [
+   [
+    "A ocupación é en tempo real?",
+    "Non. Só ves o último aviso dunha persoa, coa súa data. Para a dispoñibilidade exacta usa a aplicación do operador."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Tipo 2",
+  "h24": "24/7"
+ }
+}

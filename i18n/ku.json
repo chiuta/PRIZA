@@ -1,0 +1,46 @@
+{
+ "tagline": "otomobîla xwe ya elektrîkî şarj bike",
+ "singular": "Stasyona şarjê",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Demjimêr",
+  "fee": "Heqê ketinê",
+  "capacity": "Cih",
+  "socket:type2": "Prîzên Type 2",
+  "socket:type2_combo": "Fîşên CCS",
+  "socket:chademo": "Fîşên CHAdeMO",
+  "socket:schuko": "Prîzên Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Dixebite",
+  "busy": "🚗 Dagirtî",
+  "broken": "🔧 Şikestî"
+ },
+ "landing": {
+  "headline": "Tu li ku dikarî şarj bikî?",
+  "lead": "Stasyonên şarjê yên otomobîlên elektrîkî li Romanyayê li ser nexşeyê, bi cureyên prîzan ên naskirî û ragihandinên ajokaran.",
+  "cards": [
+   [
+    "🔌",
+    "Fîşa rast",
+    "Parzûnên ji bo CCS, Type 2 û 24/7. Tenê stasyonên ku daneyên wan fîşê dinivîsin tên nîşandan."
+   ],
+   [
+    "🔧",
+    "Dixebite?",
+    "Ajokar radigihînin: dixebite, dagirtî an xerabe."
+   ]
+  ],
+  "faq": [
+   [
+    "Dagirtîbûn zindî ye?",
+    "Na. Tu tenê ragihandina dawî ya kesekî, bi dîroka wê, dibînî. Ji bo hebûna rast sepana operator bi kar bîne."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}
