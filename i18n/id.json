@@ -1,0 +1,46 @@
+{
+ "tagline": "isi daya mobil listrik",
+ "singular": "Stasiun pengisian",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Jam buka",
+  "fee": "Tiket masuk",
+  "capacity": "Tempat",
+  "socket:type2": "Soket Tipe 2",
+  "socket:type2_combo": "Colokan CCS",
+  "socket:chademo": "Colokan CHAdeMO",
+  "socket:schuko": "Soket Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Berfungsi",
+  "busy": "🚗 Terpakai",
+  "broken": "🔧 Rusak"
+ },
+ "landing": {
+  "headline": "Di mana bisa mengisi daya?",
+  "lead": "Stasiun pengisian kendaraan listrik di Rumania di peta, dengan jenis soket yang diketahui dan laporan pengemudi.",
+  "cards": [
+   [
+    "🔌",
+    "Colokan yang tepat",
+    "Filter CCS, Tipe 2, dan 24/7. Hanya stasiun yang datanya mencantumkan colokan tersebut yang ditampilkan."
+   ],
+   [
+    "🔧",
+    "Apakah berfungsi?",
+    "Pengemudi melaporkan: berfungsi, terpakai, atau rusak."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah status keterpakaiannya langsung?",
+    "Tidak. Anda hanya melihat laporan terakhir dari seseorang, beserta tanggalnya. Untuk ketersediaan pasti, gunakan aplikasi operator."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Tipe 2",
+  "h24": "24/7"
+ }
+}
