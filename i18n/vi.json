@@ -1,0 +1,46 @@
+{
+ "tagline": "sạc ô tô điện",
+ "singular": "Trạm sạc",
+ "fields": {
+  "operator": "Đơn vị vận hành",
+  "opening_hours": "Giờ mở cửa",
+  "fee": "Phí vào cửa",
+  "capacity": "Số chỗ",
+  "socket:type2": "Ổ cắm Type 2",
+  "socket:type2_combo": "Đầu cắm CCS",
+  "socket:chademo": "Đầu cắm CHAdeMO",
+  "socket:schuko": "Ổ cắm Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Hoạt động",
+  "busy": "🚗 Đang có xe",
+  "broken": "🔧 Bị hỏng"
+ },
+ "landing": {
+  "headline": "Sạc ở đâu?",
+  "lead": "Trạm sạc xe điện ở Romania trên bản đồ, kèm loại ổ cắm đã biết và báo cáo của tài xế.",
+  "cards": [
+   [
+    "🔌",
+    "Đúng đầu cắm",
+    "Bộ lọc CCS, Type 2 và 24/7. Chỉ hiện trạm mà dữ liệu có ghi đầu cắm đó."
+   ],
+   [
+    "🔧",
+    "Có hoạt động không?",
+    "Tài xế báo: hoạt động, đang có xe hoặc hỏng."
+   ]
+  ],
+  "faq": [
+   [
+    "Tình trạng chỗ có theo thời gian thực?",
+    "Không. Bạn chỉ thấy báo cáo mới nhất của một người, kèm ngày. Muốn biết chính xác, hãy dùng ứng dụng của đơn vị vận hành."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}
