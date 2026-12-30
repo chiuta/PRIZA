@@ -1,0 +1,46 @@
+{
+ "tagline": "chaji gari lako la umeme",
+ "singular": "Kituo cha kuchaji",
+ "fields": {
+  "operator": "Mwendeshaji",
+  "opening_hours": "Saa za kazi",
+  "fee": "Kiingilio",
+  "capacity": "Nafasi",
+  "socket:type2": "Soketi za Type 2",
+  "socket:type2_combo": "Plagi za CCS",
+  "socket:chademo": "Plagi za CHAdeMO",
+  "socket:schuko": "Soketi za Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Kinafanya kazi",
+  "busy": "🚗 Kinatumika",
+  "broken": "🔧 Limevunjika"
+ },
+ "landing": {
+  "headline": "Unaweza kuchaji wapi?",
+  "lead": "Vituo vya kuchaji magari ya umeme nchini Romania kwenye ramani, na aina za soketi zinazojulikana na ripoti za madereva.",
+  "cards": [
+   [
+    "🔌",
+    "Plagi sahihi",
+    "Vichujio vya CCS, Type 2 na saa 24. Vinaonyeshwa tu vituo ambavyo data yake inataja plagi hiyo."
+   ],
+   [
+    "🔧",
+    "Je, kinafanya kazi?",
+    "Madereva wanaripoti: kinafanya kazi, kinatumika au kimeharibika."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, hali ya matumizi ni ya moja kwa moja?",
+    "Hapana. Unaona tu ripoti ya mwisho ya mtu, na tarehe yake. Kwa upatikanaji kamili tumia programu ya mwendeshaji."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}
