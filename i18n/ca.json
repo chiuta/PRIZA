@@ -1,0 +1,46 @@
+{
+ "tagline": "carregueu el cotxe elèctric",
+ "singular": "Punt de càrrega",
+ "fields": {
+  "operator": "Operador",
+  "opening_hours": "Horari",
+  "fee": "Entrada",
+  "capacity": "Nombre de places",
+  "socket:type2": "Presa Type 2",
+  "socket:type2_combo": "Connector CCS",
+  "socket:chademo": "Connector CHAdeMO",
+  "socket:schuko": "Presa Schuko"
+ },
+ "reports": {
+  "ok": "⚡ Funciona",
+  "busy": "🚗 Ocupat",
+  "broken": "🔧 Trencat"
+ },
+ "landing": {
+  "headline": "On carrego?",
+  "lead": "Punts de càrrega per a cotxes elèctrics a Romania, al mapa, amb els tipus de presa coneguts i avisos dels conductors.",
+  "cards": [
+   [
+    "🔌",
+    "El connector adequat",
+    "Filtres CCS, Type 2 i 24/7. Només es mostren els punts on les dades indiquen el connector."
+   ],
+   [
+    "🔧",
+    "Funciona?",
+    "Els conductors informen: funciona, ocupat o avariat."
+   ]
+  ],
+  "faq": [
+   [
+    "La disponibilitat és en temps real?",
+    "No. Només veieu l'últim avís d'algú, amb la data. Per a més exactitud, consulteu l'aplicació de l'operador."
+   ]
+  ]
+ },
+ "filters": {
+  "ccs": "CCS",
+  "t2": "Type 2",
+  "h24": "24/7"
+ }
+}
